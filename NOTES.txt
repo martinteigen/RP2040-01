@@ -1,0 +1,5 @@
+Resetting COM4
+Converting to uf2, output size: 142336, start address: 0x2000
+Scanning for RP2040 devices
+Flashing E: (RPI-RP2)
+Wrote 142336 bytes to E:/NEW.UF2
